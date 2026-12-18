@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/barisadiy1974-hub/relaypulse/releases/latest">Download</a> ·
+  <a href="https://github.com/barisadiy1974-hub/relaypulse/releases?q=android&expanded=true">Android</a> ·
   <a href="GUIDE.md">User Guide</a> ·
   <a href="https://barisadiy1974-hub.github.io/relaypulse">Website</a>
 </p>
@@ -68,8 +69,9 @@ bulk fail2ban / SSH-exposure checks across the fleet.
 | Windows (x64) | Portable `.exe`, no install |
 | Linux (x64) | AppImage |
 | Linux (ARM64) | AppImage — Raspberry Pi and ARM servers |
+| Android | `.apk` — separate release, see [Android releases](https://github.com/barisadiy1974-hub/relaypulse/releases?q=android&expanded=true) |
 
-Grab the latest build from the [Releases page](https://github.com/barisadiy1974-hub/relaypulse/releases/latest).
+Grab the latest desktop build from the [Releases page](https://github.com/barisadiy1974-hub/relaypulse/releases/latest). The Android app is published as its own release (tag `android-v…`): [latest Android APKs](https://github.com/barisadiy1974-hub/relaypulse/releases?q=android&expanded=true).
 
 The ARM64 build runs headless on a Raspberry Pi — pair it with Xvfb and noVNC and you
 have a monitoring box you can reach from any browser on your network.
